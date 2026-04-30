@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Form</title>
+
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<section class="p-6 max-w-xl mx-auto">
+  <h2 class="text-2xl font-bold mb-4">Order Form</h2>
+
+  <form class="bg-white p-6 rounded-2xl shadow space-y-4">
+    
+    <div>
+      <label class="block mb-1">Full Name</label>
+      <input type="text" class="w-full border p-2 rounded" placeholder="Enter your name" required>
+    </div>
+
+    <div>
+      <label class="block mb-1">Email</label>
+      <input type="email" class="w-full border p-2 rounded" placeholder="Enter your email" required>
+    </div>
+
+    <div>
+      <label class="block mb-1">Product</label>
+      <select class="w-full border p-2 rounded">
+        <option>Product 1</option>
+        <option>Product 2</option>
+        <option>Product 3</option>
+      </select>
+    </div>
+
+    <div>
+      <label class="block mb-1">Message</label>
+      <textarea class="w-full border p-2 rounded" placeholder="Your message"></textarea>
+    </div>
+
+    <button type="submit" class="bg-black text-white px-4 py-2 rounded-xl">
+      Submit
+    </button>
+
+  </form>
+</section>
+
+</body>
+</html>
